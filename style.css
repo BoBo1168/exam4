@@ -282,6 +282,61 @@ header{
     color: #6D698C;
     line-height: 24px;
 }
+.section4{
+    background-color: #F6F5FF;
+    padding: 50px 0 70px 0;
+}
+.sec4{
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sec4-left h2{
+    font-size: 38px;
+    font-weight: 700;
+    color: #2E2B3F;
+    line-height: 1.25;
+    margin-bottom: 24px;
+}
+.sec4-text1{
+    font-size: 16px;
+    color: #6D698C;
+    line-height: 24px;
+    margin-bottom: 36px;
+}
+.sec4-items{
+    display: flex;
+    gap: 35px;
+    margin-bottom: 36px;
+}
+.sec4-item{
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+.sec4-item i{
+    font-size: 26px;
+    margin-top: 2px;
+}
+.sec4-item p{
+    font-size: 14px;
+    font-weight: 600;
+    color: #2E2B3F;
+    line-height: 1.45;
+}
+.sec4-text2{
+    font-size: 15px;
+    color: #6D698C;
+    line-height: 1.55;
+}
+.sec4-right img{
+    max-width: 620px;
+    width: 100%;
+    display: block;
+}
 
 
 
@@ -333,6 +388,20 @@ header{
     }
     .sec3-card{
         width: 50%;
+    }
+    .sec4{
+        flex-direction: column;
+        padding: 10px;
+    }
+    .sec4-items{
+        flex-direction: column;
+        width: 100%;
+        padding-left: 40px;
+    }
+    .sec4-left h2, p{
+        font-size: 26px;
+        text-align: center;
+    
     }
    
 
