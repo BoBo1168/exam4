@@ -601,7 +601,78 @@ header{
     line-height: 1.55;
     padding-left: 70px;
 }
-
+.section9{
+    background-color: #EE5F53;
+    padding: 60px 0 0 0;
+    color: white;
+    overflow: hidden;
+}
+.sec9{
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.sec9-left{
+    max-width: 620px;
+    padding-bottom: 60px;
+}
+.sec9-left h2{
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 16px;
+}
+.sec9-left h2 span{
+    color: #FFD43B;
+}
+.sec9-text1{
+    font-size: 18px;
+    color: #FFEAE7;
+    margin-bottom: 40px;
+}
+.sec9-form{
+    display: flex;
+    gap: 20px;
+}
+.sec9-reg{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.sec9-name{
+    font-size: 13px;
+    color: #FFDCD8;
+    margin-bottom: 10px;
+}
+.sec9-input::placeholder{
+    color: #AFACC9;
+}
+.sec9-check{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+.sec9-check i{
+    font-size: 12px;
+    color: #FFDCD8;
+    margin-top: 2px;
+}
+.sec9-check p{
+    font-size: 11px;
+    color: #FFDCD8;
+    line-height: 1.4;
+}
+.sec9-right{
+    align-self: flex-end;
+}
+.sec9-right img{
+    max-width: 520px;
+    width: 100%;
+    display: block;
+}
 
 
 
@@ -728,6 +799,27 @@ header{
     .sec8-card p{
         padding-left: 0;
         text-align: left;
+    }
+    .sec9{
+        flex-direction: column;
+        padding: 10px 15px 0 15px;
+    }
+    .sec9-left{
+        padding-bottom: 30px;
+        text-align: center;
+    }
+    .sec9-left h2{
+        font-size: 24px;
+        text-align: center;
+    }
+    .sec9-form{
+        flex-direction: column;
+    }
+    .sec9-name, .sec9-check p{
+        text-align: left;
+    }
+    .sec9-right{
+        display: none;
     }
    
 
