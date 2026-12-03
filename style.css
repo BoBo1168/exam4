@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+header{
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #5B45FF;
+}
+.tel{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.btn1{
+    padding: 16px 24px;
+    background-color: #2DBC7C;
+    border: none;
+    color: white;
+    border-bottom-left-radius: 30px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    
+}
+.tel i{
+    color: white;
+}
+.fa-brands{
+    padding: 10px;
+    border: 1px solid #E1DEFC;
+    border-radius: 8px;
+}
+.fa-phone-volume{
+    padding: 10px;
+    border: 1px solid #E1DEFC;
+    border-radius: 8px;
+}
