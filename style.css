@@ -673,6 +673,39 @@ header{
     width: 100%;
     display: block;
 }
+footer{
+    background-color: #797396;
+    padding: 28px 0;
+    color: #E2DFFF;
+}
+.foot{
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.foot-info{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    font-size: 13px;
+    color: #E2DFFF;
+}
+.foot-icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+.foot-icon .fa-brands,
+.foot-icon .fa-phone-volume{
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+}
 
 
 
@@ -820,6 +853,25 @@ header{
     }
     .sec9-right{
         display: none;
+    }
+    footer{
+        padding: 25px 10px;
+    }
+    .foot{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .foot p{
+        font-size: 16px;
+    }
+    .foot-info{
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+    .foot-icon{
+        flex-wrap: wrap;
+        justify-content: center;
     }
    
 
