@@ -554,6 +554,53 @@ header{
 .btn5:hover{
     background-color: #3f2bd8;
 }
+.section8{
+    background-color: #F6F5FF;
+    padding: 60px 0 80px 0;
+}
+.sec8{
+    max-width: 1280px;
+    margin: auto;
+}
+.sec8 h2{
+    text-align: center;
+    font-size: 38px;
+    font-weight: 700;
+    color: #2E2B3F;
+    line-height: 1.25;
+    margin-bottom: 50px;
+}
+.sec8-cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.sec8-card{
+    background-color: white;
+    border-radius: 16px;
+    padding: 36px 40px;
+}
+.sec8-top{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 20px;
+}
+.sec8-top i{
+    font-size: 46px;
+}
+.sec8-top h3{
+    font-size: 18px;
+    font-weight: 700;
+    color: #2E2B3F;
+    line-height: 1.35;
+}
+.sec8-card p{
+    font-size: 14px;
+    color: #6D698C;
+    line-height: 1.55;
+    padding-left: 70px;
+}
 
 
 
@@ -655,6 +702,32 @@ header{
     .sec7-box{
         border-bottom-right-radius: 0;
         text-align: center;
+    }
+   .sec8{
+        padding: 10px;
+    }
+    .sec8 h2{
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+    .sec8-cards{
+        grid-template-columns: 1fr;
+    }
+    .sec8-card{
+        padding: 24px 20px;
+    }
+    .sec8-top{
+        gap: 16px;
+    }
+    .sec8-top i{
+        font-size: 36px;
+    }
+    .sec8-top h3{
+        text-align: left;
+    }
+    .sec8-card p{
+        padding-left: 0;
+        text-align: left;
     }
    
 
