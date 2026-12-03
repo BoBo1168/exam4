@@ -786,6 +786,9 @@ footer{
     .sec5-name{
         text-align: left;
     }
+    .sec5-right{
+        display: none;
+    }
     .sec6{
         padding: 10px;
     }
